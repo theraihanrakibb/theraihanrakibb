@@ -36,7 +36,7 @@
 
 ## <samp>Selected Work</samp>
 
-<div align="center">
+<div align="left">
   <a href="https://github.com/kvcache-ai/Mooncake"><img src="assets/studio/theme-project-mooncake.svg" width="420" alt="Mooncake: contributing process-group collectives and expert-parallel dispatch. C++ and RDMA." /></a>
   <a href="https://github.com/theraihanrakibb/nvfp4-dit"><img src="assets/studio/theme-project-nvfp4.svg" width="420" alt="NVFP4-DiT: 4-bit audio-guided video diffusion with Triton and FP4." /></a>
   <a href="https://github.com/theraihanrakibb/ai-infra-portfolio"><img src="assets/studio/theme-project-infra.svg" width="420" alt="AI Infrastructure Portfolio: ten Dockerized services with CI and reproducible quickstarts." /></a>
@@ -45,7 +45,7 @@
 
 ## <samp>Tech Stack</samp>
 
-<div align="center">
+<div align="left">
   <picture>
     <source media="(max-width: 1000px)" srcset="assets/studio/tech-card-colors-narrow.svg" />
     <img src="assets/studio/tech-card-colors-wide.svg" alt="Mooncake, SGLang, vLLM, KV Cache, PD Disaggregation, RDMA, C++, CUDA, Triton, GEMM Optimization, FP8, FP4, Nsight, PyTorch, Distributed Training, Docker, Kubernetes, Linux, Diffusion, DiT, Hugging Face, Transformers, OpenCV, Python, Bash, SQL, Data Structures, Algorithms" />
@@ -54,32 +54,32 @@
 
 ## <samp>Research & Experience</samp>
 
-<div align="center">
+<div align="left">
   <a href="https://approaching-ai.com/en/"><img src="assets/studio/info-bullets-approaching.svg" width="420" alt="Approaching.AI, Distributed Inference R&amp;D Intern. I work on Mooncake and agent RL, in collaboration with Tsinghua MADSys." /></a>
   <a href="https://github.com/SJTU-ReArch-Group"><img src="assets/studio/info-bullets-rearch.svg" width="420" alt="SJTU ReArch Lab, Research Intern. I develop CUDA and Triton inference kernels and work on FP8 and FP4 KV-cache compression." /></a>
 </div>
 
-<div align="center">
+<div align="left">
   <a href="https://infix.io/"><img src="assets/studio/info-mark-infix.svg" width="420" alt="InfiX.ai, Technical Staff, Shenzhen, April to June 2026. Worked on SGLang inference and three-tier KV-cache offloading over Mooncake RDMA." /></a>
   <a href="https://en.nwpu.edu.cn/"><img src="assets/studio/nwpu-ta-title-aligned.svg" width="420" alt="Northwestern Polytechnical University. Teaching Assistant (TA), Object-Oriented Programming (OOP). Teaching Assistant (TA), QT Cross-Platform Framework Design and Programming." /></a>
 </div>
 
 <sub><samp>Collaborations</samp></sub>
 
-<div align="center">
+<div align="left">
   <a href="https://madsys.cs.tsinghua.edu.cn/"><img src="assets/studio/opt-collab-logo-madsys-lite.svg" alt="Tsinghua MADSys" /></a>
   <a href="https://kvcache.ai/"><img src="assets/studio/opt-collab-logo-kvcache.svg" alt="KVCache.AI" /></a>
 </div>
 
 ## <samp>Selected Results</samp>
 
-<div align="center">
+<div align="left">
   <a href="https://github.com/kvcache-ai/Mooncake"><img src="assets/studio/theme-info-ttft.svg" width="420" alt="Time to first token fell from 55 seconds to 6.7 seconds with three-tier Mooncake KV-cache offloading over RDMA on four NVIDIA A800 GPUs, 80 GB each, at a 92% cache hit rate." /></a>
 </div>
 
 ## <samp>Education</samp>
 
-<div align="center">
+<div align="left">
   <a href="https://en.nwpu.edu.cn/"><img src="assets/studio/education-masters-uniform.svg" width="420" alt="Northwestern Polytechnical University, Xi’an, China. M.E. in Software Engineering, 2024 to 2027. Rank 2 of 87 (Top 5%), GPA 88 out of 100, Chinese Government Scholarship." /></a>
   <a href="https://en.nwpu.edu.cn/"><img src="assets/studio/education-bachelors-rank-3-of-75.svg" width="420" alt="Northwestern Polytechnical University, Xi’an, China. B.E. in Computer Science, 2020 to 2024. Rank 3 of 75 (Top 5%), GPA 85 out of 100, Outstanding Graduate, Presidential Scholarship." /></a>
 </div>
@@ -88,7 +88,7 @@
 
 ### <samp>More Projects</samp>
 
-<div align="center">
+<div align="left">
   <a href="https://github.com/theraihanrakibb/llm-gateway"><img src="assets/studio/theme-mini-gateway.svg" alt="LLM Gateway" /></a>
   <a href="https://github.com/theraihanrakibb/mini-llm-serve"><img src="assets/studio/theme-mini-serve.svg" alt="Mini LLM Serve" /></a>
   <a href="https://github.com/theraihanrakibb/llm-benchmark"><img src="assets/studio/theme-mini-benchmark.svg" alt="LLM Benchmark" /></a>
