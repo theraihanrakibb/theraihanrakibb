@@ -22,6 +22,15 @@
   <img height="20" vspace="3" src="https://komarev.com/ghpvc/?username=theraihanrakibb&amp;label=Profile%20Views&amp;color=174e91&amp;style=flat" alt="Profile views" />
 </div>
 
+## Selected Contributions
+
+- [Mooncake #5755](https://github.com/kvcache-ai/Mooncake/pull/5755): Hierarchical AllReduce topology and algorithm for multi-node process groups (open PR).
+- [verl #9035](https://github.com/verl-project/verl/pull/9035): Restore the SGLang generation gate if rollout pause is canceled (open PR).
+
+## Start Here
+
+[NVFP4-DiT](https://github.com/theraihanrakibb/nvfp4-dit) · [KV-cache simulator](https://github.com/theraihanrakibb/kv-cache-simulator) · [Mini LLM Serve](https://github.com/theraihanrakibb/mini-llm-serve) · [AI infrastructure project index](https://github.com/theraihanrakibb/ai-infra-portfolio) · [Multimodal deepfake detection thesis](https://github.com/theraihanrakibb/deepfake-av-detector)
+
 ## <samp>Selected Work</samp>
 
 <div align="center">
@@ -63,7 +72,6 @@
 
 <div align="center">
   <a href="https://github.com/kvcache-ai/Mooncake"><img src="assets/studio/theme-info-ttft.svg" width="420" alt="Time to first token fell from 55 seconds to 6.7 seconds with three-tier Mooncake KV-cache offloading over RDMA on four NVIDIA A800 GPUs, 80 GB each, at a 92% cache hit rate." /></a>
-  <a href="https://github.com/theraihanrakibb/nvfp4-dit"><img src="assets/studio/theme-info-fp4.svg" width="420" alt="NVFP4-DiT: FP4-packed Triton kernels achieved 3.2 times the speed and used one-quarter of the memory compared with FP16. The paper is under review at IEEE TNNLS." /></a>
 </div>
 
 ## <samp>Education</samp>
