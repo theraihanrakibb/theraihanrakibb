@@ -70,7 +70,7 @@
 
 ## <samp>Selected Results</samp>
 
-<div align="center">
+<div align="left">
   <a href="https://github.com/kvcache-ai/Mooncake"><img src="assets/studio/theme-info-ttft.svg" width="420" alt="Time to first token fell from 55 seconds to 6.7 seconds with three-tier Mooncake KV-cache offloading over RDMA on four NVIDIA A800 GPUs, 80 GB each, at a 92% cache hit rate." /></a>
 </div>
 
