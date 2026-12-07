@@ -24,12 +24,15 @@
 
 ## Selected Contributions
 
-- [Mooncake #5755](https://github.com/kvcache-ai/Mooncake/pull/5755): Hierarchical AllReduce topology and algorithm for multi-node process groups (open PR).
-- [verl #9035](https://github.com/verl-project/verl/pull/9035): Restore the SGLang generation gate if rollout pause is canceled (open PR).
+- [Mooncake #5755](https://github.com/kvcache-ai/Mooncake/pull/5755): Add hierarchical AllReduce for multi-node process groups (open).
+- [Mooncake #5792](https://github.com/kvcache-ai/Mooncake/pull/5792): Publish host identity and scope low-latency transport to local peers (open).
+- [veRL #9035](https://github.com/verl-project/verl/pull/9035): Restore the SGLang generation gate if rollout pause is canceled (open).
+- [Mooncake device transport #1](https://github.com/niwehao/Mooncake/pull/1): Require NCCL 2.31.2 for expert-parallel device transport (merged into a fork).
 
 ## Start Here
 
-[NVFP4-DiT](https://github.com/theraihanrakibb/nvfp4-dit) · [KV-cache simulator](https://github.com/theraihanrakibb/kv-cache-simulator) · [Mini LLM Serve](https://github.com/theraihanrakibb/mini-llm-serve) · [AI infrastructure project index](https://github.com/theraihanrakibb/ai-infra-portfolio) · [Multimodal deepfake detection thesis](https://github.com/theraihanrakibb/deepfake-av-detector)
+[Mooncake](https://github.com/kvcache-ai/Mooncake) · [SGLang](https://github.com/sgl-project/sglang) · [veRL](https://github.com/verl-project/verl)
+
 
 ## <samp>Selected Work</samp>
 
@@ -63,14 +66,14 @@
 
 <sub><samp>Collaborations</samp></sub>
 
-<div>
+<div align="center">
   <a href="https://madsys.cs.tsinghua.edu.cn/"><img src="assets/studio/opt-collab-logo-madsys-lite.svg" alt="Tsinghua MADSys" /></a>
   <a href="https://kvcache.ai/"><img src="assets/studio/opt-collab-logo-kvcache.svg" alt="KVCache.AI" /></a>
 </div>
 
 ## <samp>Selected Results</samp>
 
-<div align="left">
+<div align="center">
   <a href="https://github.com/kvcache-ai/Mooncake"><img src="assets/studio/theme-info-ttft.svg" width="420" alt="Time to first token fell from 55 seconds to 6.7 seconds with three-tier Mooncake KV-cache offloading over RDMA on four NVIDIA A800 GPUs, 80 GB each, at a 92% cache hit rate." /></a>
 </div>
 
@@ -85,7 +88,7 @@
 
 ### <samp>More Projects</samp>
 
-<div>
+<div align="center">
   <a href="https://github.com/theraihanrakibb/llm-gateway"><img src="assets/studio/theme-mini-gateway.svg" alt="LLM Gateway" /></a>
   <a href="https://github.com/theraihanrakibb/mini-llm-serve"><img src="assets/studio/theme-mini-serve.svg" alt="Mini LLM Serve" /></a>
   <a href="https://github.com/theraihanrakibb/llm-benchmark"><img src="assets/studio/theme-mini-benchmark.svg" alt="LLM Benchmark" /></a>
