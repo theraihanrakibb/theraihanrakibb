@@ -16,11 +16,7 @@
   <a href="Raihan_Technical_Resume.pdf"><img src="assets/studio/card-contact-5.svg" height="25" alt="Technical CV" /></a>
 </div>
 
-<div align="center">
-  <a href="https://github.com/theraihanrakibb?tab=followers"><img height="20" vspace="3" src="https://img.shields.io/github/followers/theraihanrakibb?style=flat&amp;logo=github&amp;logoColor=white&amp;labelColor=14253b&amp;color=174e91&amp;label=Followers" alt="GitHub followers" /></a>
-  <a href="https://github.com/theraihanrakibb?tab=repositories&amp;sort=stargazers"><img height="20" vspace="3" src="https://img.shields.io/github/stars/theraihanrakibb?style=flat&amp;logo=github&amp;logoColor=white&amp;labelColor=14253b&amp;color=174e91&amp;label=Stars" alt="GitHub stars" /></a>
-  <img height="20" vspace="3" src="https://komarev.com/ghpvc/?username=theraihanrakibb&amp;label=Profile%20Views&amp;color=174e91&amp;style=flat" alt="Profile views" />
-</div>
+[Followers](https://github.com/theraihanrakibb?tab=followers) · [Repositories by stars](https://github.com/theraihanrakibb?tab=repositories&sort=stargazers)
 
 ## Selected Contributions
 
@@ -42,12 +38,10 @@
 
 ## <samp>Tech Stack</samp>
 
-<div align="center">
-  <picture>
-    <source media="(max-width: 1000px)" srcset="assets/studio/tech-card-colors-narrow.svg" />
-    <img src="assets/studio/tech-card-colors-wide.svg" alt="Mooncake, SGLang, vLLM, KV Cache, PD Disaggregation, RDMA, C++, CUDA, Triton, GEMM Optimization, FP8, FP4, Nsight, PyTorch, Distributed Training, Docker, Kubernetes, Linux, Diffusion, DiT, Hugging Face, Transformers, OpenCV, Python, Bash, SQL, Data Structures, Algorithms" />
-  </picture>
-</div>
+- **Inference and serving:** Mooncake, SGLang, vLLM, KV cache, prefill–decode disaggregation, RDMA
+- **GPU and low precision:** C++, CUDA, Triton, GEMM optimization, FP8, FP4, Nsight
+- **ML and infrastructure:** PyTorch, distributed training, Docker, Kubernetes, Linux, diffusion, DiT, Hugging Face, Transformers, OpenCV
+- **Programming:** Python, Bash, SQL, data structures and algorithms
 
 ## <samp>Research & Experience</samp>
 
@@ -73,6 +67,16 @@
 <div align="left">
   <a href="https://github.com/kvcache-ai/Mooncake"><img src="assets/studio/theme-info-ttft.svg" width="420" alt="Time to first token fell from 55 seconds to 6.7 seconds with three-tier Mooncake KV-cache offloading over RDMA on four NVIDIA A800 GPUs, 80 GB each, at a 92% cache hit rate." /></a>
 </div>
+
+<details>
+<summary>Selectable result text</summary>
+
+**Time to first token: 55 s → 6.7 s**  
+Three-tier KV-cache offload over RDMA  
+Four NVIDIA A800 GPUs (80 GB each)  
+Mooncake · 92% cache hit rate
+
+</details>
 
 ## <samp>Education</samp>
 
