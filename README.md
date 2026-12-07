@@ -34,7 +34,7 @@
 [Mooncake](https://github.com/kvcache-ai/Mooncake) · [SGLang](https://github.com/sgl-project/sglang) · [veRL](https://github.com/verl-project/verl)
 
 
-## <samp>Selected Work</samp>
+## Selected Work
 
 <div align="left">
   <a href="https://github.com/kvcache-ai/Mooncake"><img src="assets/studio/theme-project-mooncake.svg" width="420" alt="Mooncake: contributing process-group collectives and expert-parallel dispatch. C++ and RDMA." /></a>
@@ -43,7 +43,7 @@
   <a href="https://github.com/theraihanrakibb/deepfake-av-detector"><img src="assets/studio/theme-project-deepfake.svg" width="420" alt="Multimodal deepfake detection: M.E. thesis on audio, video, and temporal inconsistencies." /></a>
 </div>
 
-## <samp>Tech Stack</samp>
+## Tech Stack
 
 <div align="left">
   <picture>
@@ -52,7 +52,7 @@
   </picture>
 </div>
 
-## <samp>Research & Experience</samp>
+## Research & Experience
 
 <div align="left">
   <a href="https://approaching-ai.com/en/"><img src="assets/studio/info-bullets-approaching.svg" width="420" alt="Approaching.AI, Distributed Inference R&amp;D Intern. I work on Mooncake and agent RL, in collaboration with Tsinghua MADSys." /></a>
@@ -64,20 +64,20 @@
   <a href="https://en.nwpu.edu.cn/"><img src="assets/studio/nwpu-ta-title-aligned.svg" width="420" alt="Northwestern Polytechnical University. Teaching Assistant (TA), Object-Oriented Programming (OOP). Teaching Assistant (TA), QT Cross-Platform Framework Design and Programming." /></a>
 </div>
 
-<sub><samp>Collaborations</samp></sub>
+<sub>Collaborations</sub>
 
 <div align="left">
   <a href="https://madsys.cs.tsinghua.edu.cn/"><img src="assets/studio/opt-collab-logo-madsys-lite.svg" alt="Tsinghua MADSys" /></a>
   <a href="https://kvcache.ai/"><img src="assets/studio/opt-collab-logo-kvcache.svg" alt="KVCache.AI" /></a>
 </div>
 
-## <samp>Selected Results</samp>
+## Selected Results
 
 <div align="left">
   <a href="https://github.com/kvcache-ai/Mooncake"><img src="assets/studio/theme-info-ttft.svg" width="420" alt="Time to first token fell from 55 seconds to 6.7 seconds with three-tier Mooncake KV-cache offloading over RDMA on four NVIDIA A800 GPUs, 80 GB each, at a 92% cache hit rate." /></a>
 </div>
 
-## <samp>Education</samp>
+## Education
 
 <div align="left">
   <a href="https://en.nwpu.edu.cn/"><img src="assets/studio/education-masters-uniform.svg" width="420" alt="Northwestern Polytechnical University, Xi’an, China. M.E. in Software Engineering, 2024 to 2027. Rank 2 of 87 (Top 5%), GPA 88 out of 100, Chinese Government Scholarship." /></a>
@@ -86,7 +86,7 @@
 
 ---
 
-### <samp>More Projects</samp>
+### More Projects
 
 <div align="left">
   <a href="https://github.com/theraihanrakibb/llm-gateway"><img src="assets/studio/theme-mini-gateway.svg" alt="LLM Gateway" /></a>
@@ -95,7 +95,7 @@
   <a href="https://github.com/theraihanrakibb/kv-cache-simulator"><img src="assets/studio/theme-mini-cache.svg" alt="KV Cache Simulator" /></a>
 </div>
 
-## <samp>Activity</samp>
+## Activity
 
 <a href="https://github.com/theraihanrakibb#contribution-activity">
   <picture>

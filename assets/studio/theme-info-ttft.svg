@@ -10,8 +10,8 @@
   <g fill="var(--ink)" font-family="Cascadia Mono, SFMono-Regular, Consolas, Liberation Mono, monospace">
     <text class="card-kicker" x="26" y="37" font-family="Cascadia Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15">TIME TO FIRST TOKEN</text>
     <text x="26" y="94" font-size="34" font-weight="bold">55 s → 6.7 s</text>
-    <text x="26" y="132" font-size="20">Three-tier KV-cache offload over RDMA</text>
-    <text x="26" y="159" font-size="20">Four NVIDIA A800 GPUs (80 GB each)</text>
+    <text x="26" y="132" font-size="20" font-family="Arial, Helvetica, sans-serif">Three-tier KV-cache offload over RDMA</text>
+    <text x="26" y="159" font-size="20" font-family="Arial, Helvetica, sans-serif">Four NVIDIA A800 GPUs (80 GB each)</text>
     <text class="card-footer" x="26" y="257" font-family="Cascadia Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14">MOONCAKE / 92% CACHE HIT RATE</text>
   </g>
   <path d="M26 226h538" stroke="var(--accent)" stroke-opacity=".55"/>

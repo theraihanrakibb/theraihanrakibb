@@ -9,10 +9,10 @@
   <rect class="card-surface" x="1" y="1" width="588" height="283" rx="10"/>
   <g fill="var(--ink)" font-family="Cascadia Mono, SFMono-Regular, Consolas, Liberation Mono, monospace">
     <text class="card-kicker" x="26" y="37" font-family="Cascadia Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15">TEACHING ASSISTANT</text>
-    <text x="26" y="88" font-size="24" font-weight="bold">Northwestern Polytechnical University</text>
-    <circle cx="29" cy="126" r="2.5" fill="var(--accent)"/><text x="43" y="132" font-size="20">Object-Oriented Programming (OOP)</text>
-    <circle cx="29" cy="153" r="2.5" fill="var(--accent)"/><text x="43" y="159" font-size="20">QT Cross-Platform Framework</text>
-    <text x="43" y="186" font-size="20">Design and Programming</text>
+    <text x="26" y="88" font-size="24" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Northwestern Polytechnical University</text>
+    <circle cx="29" cy="126" r="2.5" fill="var(--accent)"/><text x="43" y="132" font-size="20" font-family="Arial, Helvetica, sans-serif">Object-Oriented Programming (OOP)</text>
+    <circle cx="29" cy="153" r="2.5" fill="var(--accent)"/><text x="43" y="159" font-size="20" font-family="Arial, Helvetica, sans-serif">QT Cross-Platform Framework</text>
+    <text x="43" y="186" font-size="20" font-family="Arial, Helvetica, sans-serif">Design and Programming</text>
     <text class="card-footer" x="26" y="257" font-family="Cascadia Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14">XI’AN, CHINA</text>
   </g>
   <path d="M26 226h538" stroke="var(--accent)" stroke-opacity=".55"/>

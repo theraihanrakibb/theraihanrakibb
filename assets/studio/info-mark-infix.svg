@@ -9,9 +9,9 @@
   <rect class="card-surface" x="1" y="1" width="588" height="283" rx="10"/>
   <g fill="var(--ink)" font-family="Cascadia Mono, SFMono-Regular, Consolas, Liberation Mono, monospace">
     <text class="card-kicker" x="26" y="37" font-family="Cascadia Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15">TECHNICAL STAFF</text>
-    <text x="26" y="94" font-size="34" font-weight="bold">InfiX.ai</text>
-    <text x="26" y="132" font-size="20">SGLang inference and KV-cache</text>
-    <text x="26" y="159" font-size="20">Three-tier offloading over RDMA</text>
+    <text x="26" y="94" font-size="34" font-weight="bold" font-family="Arial, Helvetica, sans-serif">InfiX.ai</text>
+    <text x="26" y="132" font-size="20" font-family="Arial, Helvetica, sans-serif">SGLang inference and KV-cache</text>
+    <text x="26" y="159" font-size="20" font-family="Arial, Helvetica, sans-serif">Three-tier offloading over RDMA</text>
     <text class="card-footer" x="26" y="257" font-family="Cascadia Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14">SHENZHEN / APR–JUN 2026</text>
   </g>
   <path d="M26 226h538" stroke="var(--accent)" stroke-opacity=".55"/>
