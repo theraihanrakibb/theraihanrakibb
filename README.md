@@ -17,9 +17,10 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/theraihanrakibb?tab=followers"><img height="20" vspace="3" src="https://img.shields.io/github/followers/theraihanrakibb?style=flat&amp;logo=github&amp;logoColor=white&amp;labelColor=14253b&amp;color=174e91&amp;label=Followers" alt="GitHub followers" /></a>
-  <a href="https://github.com/theraihanrakibb?tab=repositories&amp;sort=stargazers"><img height="20" vspace="3" src="https://img.shields.io/github/stars/theraihanrakibb?style=flat&amp;logo=github&amp;logoColor=white&amp;labelColor=14253b&amp;color=174e91&amp;label=Stars" alt="GitHub stars" /></a>
-  <img height="20" vspace="3" src="https://komarev.com/ghpvc/?username=theraihanrakibb&amp;label=Profile%20Views&amp;color=174e91&amp;style=flat" alt="Profile views" />
+  <a href="https://github.com/theraihanrakibb?tab=followers"><img height="20" vspace="3" src="https://img.shields.io/github/followers/theraihanrakibb?style=flat&amp;logo=github&amp;logoColor=white&amp;labelColor=26251f&amp;color=a87f24&amp;label=Followers" alt="GitHub followers" /></a>
+  <a href="https://github.com/theraihanrakibb?tab=repositories&amp;sort=stargazers"><img height="20" vspace="3" src="https://img.shields.io/github/stars/theraihanrakibb?style=flat&amp;logo=github&amp;logoColor=white&amp;labelColor=26251f&amp;color=a87f24&amp;label=Stars" alt="GitHub stars" /></a>
+  <a href="https://calendar.app.google/8dH4YtabDB6hqDPm7"><img height="20" vspace="3" src="https://img.shields.io/badge/Book_a_call-30_min-a87f24?style=flat&amp;logo=googlecalendar&amp;logoColor=white&amp;labelColor=26251f" alt="Book a call" /></a>
+  <img height="20" vspace="3" src="https://komarev.com/ghpvc/?username=theraihanrakibb&amp;label=Profile%20Views&amp;color=a87f24&amp;style=flat" alt="Profile views" />
 </div>
 
 ## Selected Contributions
