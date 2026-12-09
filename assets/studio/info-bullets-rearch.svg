@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="590" height="285" viewBox="0 0 590 285" role="img" aria-labelledby="title description">
   <title id="title">SJTU ReArch Lab</title><style>
-  :root { --surface:#f9f8f4; --accent:#937631; --ink:#3b2e10; --edge:#93763142; }
-  @media (prefers-color-scheme: dark) { :root { --surface:#453717; --accent:#f6dfa9; --ink:#fbfaf7; --edge:#f6dfa955; } }
+  :root { --surface:#f8f6f1; --accent:#8a6d1f; --ink:#3b2e10; --edge:#8a6d1f42; }
+  @media (prefers-color-scheme: dark) { :root { --surface:#2f2a1c; --accent:#eec96f; --ink:#fbfaf7; --edge:#eec96f55; } }
   .card-surface { fill:var(--surface); stroke:var(--edge); }
   .card-kicker, .card-footer { fill:var(--accent); }
 </style>

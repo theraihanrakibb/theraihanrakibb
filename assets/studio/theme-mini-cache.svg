@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="49" viewBox="0 0 160 49" role="img" aria-labelledby="title">
   <title id="title">KV Cache Simulator</title><style>
-  :root { --surface:#f6f4ef; --accent:#7c6736; --ink:#3b2e10; --edge:#7c673642; }
-  @media (prefers-color-scheme: dark) { :root { --surface:#352e1d; --accent:#f5e2b4; --ink:#fbfaf7; --edge:#f5e2b455; } }
+  :root { --surface:#f8f6f1; --accent:#8a6d1f; --ink:#3b2e10; --edge:#8a6d1f42; }
+  @media (prefers-color-scheme: dark) { :root { --surface:#2f2a1c; --accent:#eec96f; --ink:#fbfaf7; --edge:#eec96f55; } }
   .card-surface { fill:var(--surface); stroke:var(--edge); }
   .card-kicker, .card-footer { fill:var(--accent); }
 </style>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="590" height="285" viewBox="0 0 590 285" role="img" aria-labelledby="title">
 <title id="title">AI infrastructure</title><style>
-  :root { --surface:#faf9f5; --accent:#a52f3c; --ink:#3b2e10; --edge:#a52f3c42; }
-  @media (prefers-color-scheme: dark) { :root { --surface:#2b261b; --accent:#ff9b9f; --ink:#fbfaf7; --edge:#ff9b9f55; } }
+  :root { --surface:#f8f6f1; --accent:#8a6d1f; --ink:#3b2e10; --edge:#8a6d1f42; }
+  @media (prefers-color-scheme: dark) { :root { --surface:#2f2a1c; --accent:#eec96f; --ink:#fbfaf7; --edge:#eec96f55; } }
   .card-surface { fill:var(--surface); stroke:var(--edge); }
   .card-kicker, .card-footer { fill:var(--accent); }
 </style><rect class="card-surface" x="1" y="1" width="588" height="283" rx="10"/>

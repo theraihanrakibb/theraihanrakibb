@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="49" viewBox="0 0 160 49" role="img" aria-labelledby="title">
   <title id="title">LLM Gateway</title><style>
-  :root { --surface:#f6f4ed; --accent:#826626; --ink:#3b2e10; --edge:#82662642; }
-  @media (prefers-color-scheme: dark) { :root { --surface:#3f3214; --accent:#edd190; --ink:#fbfaf7; --edge:#edd19055; } }
+  :root { --surface:#f8f6f1; --accent:#8a6d1f; --ink:#3b2e10; --edge:#8a6d1f42; }
+  @media (prefers-color-scheme: dark) { :root { --surface:#2f2a1c; --accent:#eec96f; --ink:#fbfaf7; --edge:#eec96f55; } }
   .card-surface { fill:var(--surface); stroke:var(--edge); }
   .card-kicker, .card-footer { fill:var(--accent); }
 </style>
