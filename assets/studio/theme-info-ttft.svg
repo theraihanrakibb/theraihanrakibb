@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="590" height="285" viewBox="0 0 590 285" role="img" aria-labelledby="title description">
   <title id="title">55 s → 6.7 s</title><style>
-  :root { --surface:#ffedf0; --accent:#a52f3c; --ink:#10213b; --edge:#a52f3c42; }
-  @media (prefers-color-scheme: dark) { :root { --surface:#321c22; --accent:#ff8f9c; --ink:#f6f8fc; --edge:#ff8f9c55; } }
+  :root { --surface:#f9f7f3; --accent:#a52f3c; --ink:#3b2e10; --edge:#a52f3c42; }
+  @media (prefers-color-scheme: dark) { :root { --surface:#321c22; --accent:#ff8f9c; --ink:#fbfaf7; --edge:#ff8f9c55; } }
   .card-surface { fill:var(--surface); stroke:var(--edge); }
   .card-kicker, .card-footer { fill:var(--accent); }
 </style>

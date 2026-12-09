@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="590" height="285" viewBox="0 0 590 285" role="img" aria-labelledby="title description">
   <title id="title">M.E. in Software Engineering</title><style>
-  :root { --surface:#e4efff; --accent:#204e83; --ink:#10213b; --edge:#204e8342; }
-  @media (prefers-color-scheme: dark) { :root { --surface:#122746; --accent:#92bcff; --ink:#f6f8fc; --edge:#92bcff55; } }
+  :root { --surface:#f6f4ed; --accent:#836520; --ink:#3b2e10; --edge:#83652042; }
+  @media (prefers-color-scheme: dark) { :root { --surface:#463612; --accent:#f5da9c; --ink:#fbfaf7; --edge:#f5da9c55; } }
   .card-surface { fill:var(--surface); stroke:var(--edge); }
   .card-kicker, .card-footer { fill:var(--accent); }
 </style>

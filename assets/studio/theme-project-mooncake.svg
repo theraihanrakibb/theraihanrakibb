@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="590" height="285" viewBox="0 0 590 285" role="img" aria-labelledby="title">
 <title id="title">Mooncake</title><style>
-  :root { --surface:#ebf4ff; --accent:#174e91; --ink:#10213b; --edge:#174e9142; }
-  @media (prefers-color-scheme: dark) { :root { --surface:#14253b; --accent:#8dc6ff; --ink:#f6f8fc; --edge:#8dc6ff55; } }
+  :root { --surface:#f8f6f2; --accent:#916c17; --ink:#3b2e10; --edge:#916c1742; }
+  @media (prefers-color-scheme: dark) { :root { --surface:#3b2f14; --accent:#f5d997; --ink:#fbfaf7; --edge:#f5d99755; } }
   .card-surface { fill:var(--surface); stroke:var(--edge); }
   .card-kicker, .card-footer { fill:var(--accent); }
 </style><rect class="card-surface" x="1" y="1" width="588" height="283" rx="10"/>

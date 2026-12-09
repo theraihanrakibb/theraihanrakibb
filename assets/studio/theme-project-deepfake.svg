@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="590" height="285" viewBox="0 0 590 285" role="img" aria-labelledby="title">
 <title id="title">Deepfake detection</title><style>
-  :root { --surface:#eaf8ff; --accent:#245f83; --ink:#10213b; --edge:#245f8342; }
-  @media (prefers-color-scheme: dark) { :root { --surface:#102a38; --accent:#83d5f3; --ink:#f6f8fc; --edge:#83d5f355; } }
+  :root { --surface:#f8f6f1; --accent:#836624; --ink:#3b2e10; --edge:#83662442; }
+  @media (prefers-color-scheme: dark) { :root { --surface:#382c10; --accent:#f3d183; --ink:#fbfaf7; --edge:#f3d18355; } }
   .card-surface { fill:var(--surface); stroke:var(--edge); }
   .card-kicker, .card-footer { fill:var(--accent); }
 </style><rect class="card-surface" x="1" y="1" width="588" height="283" rx="10"/>

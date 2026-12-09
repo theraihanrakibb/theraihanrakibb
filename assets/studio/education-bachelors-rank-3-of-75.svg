@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="590" height="285" viewBox="0 0 590 285" role="img" aria-labelledby="title description">
   <title id="title">B.E. in Computer Science</title><style>
-  :root { --surface:#ebf2fb; --accent:#315c8d; --ink:#10213b; --edge:#315c8d42; }
-  @media (prefers-color-scheme: dark) { :root { --surface:#1c2d40; --accent:#a9caed; --ink:#f6f8fc; --edge:#a9caed55; } }
+  :root { --surface:#f7f5ef; --accent:#8d7131; --ink:#3b2e10; --edge:#8d713142; }
+  @media (prefers-color-scheme: dark) { :root { --surface:#40351c; --accent:#edd9a9; --ink:#fbfaf7; --edge:#edd9a955; } }
   .card-surface { fill:var(--surface); stroke:var(--edge); }
   .card-kicker, .card-footer { fill:var(--accent); }
 </style>

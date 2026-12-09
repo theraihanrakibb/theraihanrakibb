@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="160" height="49" viewBox="0 0 160 49" role="img" aria-labelledby="title">
   <title id="title">Mini LLM Serve</title><style>
-  :root { --surface:#eef0ff; --accent:#304e98; --ink:#10213b; --edge:#304e9842; }
-  @media (prefers-color-scheme: dark) { :root { --surface:#17233d; --accent:#a9b9ff; --ink:#f6f8fc; --edge:#a9b9ff55; } }
+  :root { --surface:#f9f8f4; --accent:#987930; --ink:#3b2e10; --edge:#98793042; }
+  @media (prefers-color-scheme: dark) { :root { --surface:#3d3217; --accent:#f7e2b1; --ink:#fbfaf7; --edge:#f7e2b155; } }
   .card-surface { fill:var(--surface); stroke:var(--edge); }
   .card-kicker, .card-footer { fill:var(--accent); }
 </style>
