@@ -1,9 +1,8 @@
-<div align="center">
-<picture>
+<div align=
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/studio/compact-live-hero-mobile-dark.svg" />
   <source media="(max-width: 600px)" srcset="assets/studio/compact-live-hero-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/studio/compact-live-hero-dark.svg" />
-  <img src="assets/studio/compact-live-hero-light.svg" width="844" alt="MD RAKIBUL ISLAM RAIHAN. ML System, LLM Inference, KV-Cache, Mooncake, SGLang, and Agent RL. Actions speak louder than words." />
+  <img src="assets/studio/compact-live-hero-light.svg" width="844" alt="MD RAKIBUL ISLAM RAIHAN. ML System, LLM Inference, KV-Cache, and Agent RL. Actions speak louder than words." />
 </picture>
 </div>
 
