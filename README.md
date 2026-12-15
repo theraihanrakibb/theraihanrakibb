@@ -23,10 +23,10 @@
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| [Mooncake #6426](https://github.com/kvcache-ai/Mooncake/pull/6426) | Add opt-in p50 and p95 latency reporting to pgbench | ![status](https://img.shields.io/badge/status-merged-8957e5?labelColor=0d1117) |
 | [Mooncake #5755](https://github.com/kvcache-ai/Mooncake/pull/5755) | Add hierarchical AllReduce for multi-node process groups | ![status](https://img.shields.io/badge/status-open-2f81f7?labelColor=0d1117) |
 | [Mooncake #5792](https://github.com/kvcache-ai/Mooncake/pull/5792) | Publish host identity and scope low-latency transport to local peers | ![status](https://img.shields.io/badge/status-open-2f81f7?labelColor=0d1117) |
 | [veRL #9035](https://github.com/verl-project/verl/pull/9035) | Restore the SGLang generation gate if rollout pause is canceled | ![status](https://img.shields.io/badge/status-open-2f81f7?labelColor=0d1117) |
-| [Mooncake device transport #1](https://github.com/niwehao/Mooncake/pull/1) | Require NCCL 2.31.2 for expert-parallel device transport | ![status](https://img.shields.io/badge/status-merged-8957e5?labelColor=0d1117) |
 
 ## Start Here
 
