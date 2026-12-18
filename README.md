@@ -8,8 +8,8 @@
   <a href="https://theraihanrakibb.github.io/"><img src="assets/studio/card-contact-1.svg" height="25" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/theraihanrakibb/"><img src="assets/studio/card-contact-linkedin.svg" height="25" alt="LinkedIn" /></a>
   <a href="mailto:raihanrakib.143@gmail.com"><img src="assets/studio/card-contact-3.svg" height="25" alt="Email" /></a>
-  <a href="Raihan_Research_Resume.pdf"><img src="assets/studio/card-contact-4.svg" height="25" alt="Research CV" /></a>
-  <a href="Raihan_Technical_Resume.pdf"><img src="assets/studio/card-contact-5.svg" height="25" alt="Technical CV" /></a>
+  <a href="https://theraihanrakibb.github.io/assets/resume/Raihan_Research_Resume.pdf"><img src="assets/studio/card-contact-4.svg" height="25" alt="Research CV" /></a>
+  <a href="https://theraihanrakibb.github.io/assets/resume/Raihan_Technical_Resume.pdf"><img src="assets/studio/card-contact-5.svg" height="25" alt="Technical CV" /></a>
 </div>
 
 <div align="center">
