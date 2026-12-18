@@ -24,10 +24,10 @@
     <tr><th width="145" align="left">PR</th><th width="575" align="left">Contribution</th><th width="124">Status</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="https://github.com/kvcache-ai/Mooncake/pull/6426">Mooncake #6426</a></td><td align="left">pgbench p50/p95 latency reporting</td><td align="center"><img src="https://img.shields.io/badge/Merged-8957e5?style=flat-square" alt="Merged" /></td></tr>
-    <tr><td><a href="https://github.com/kvcache-ai/Mooncake/pull/5755">Mooncake #5755</a></td><td align="left">Multi-node hierarchical AllReduce</td><td align="center"><img src="https://img.shields.io/badge/Open-2f81f7?style=flat-square" alt="Open" /></td></tr>
-    <tr><td><a href="https://github.com/kvcache-ai/Mooncake/pull/5792">Mooncake #5792</a></td><td align="left">Host identity and local-only transport</td><td align="center"><img src="https://img.shields.io/badge/Open-2f81f7?style=flat-square" alt="Open" /></td></tr>
-    <tr><td><a href="https://github.com/verl-project/verl/pull/9035">veRL #9035</a></td><td align="left">SGLang recovery after a canceled pause</td><td align="center"><img src="https://img.shields.io/badge/Open-2f81f7?style=flat-square" alt="Open" /></td></tr>
+    <tr><td><a href="https://github.com/kvcache-ai/Mooncake/pull/6426">Mooncake #6426</a></td><td align="left">pgbench p50/p95 latency reporting</td><td align="center"><img src="https://img.shields.io/badge/Merged-174E91?style=flat" alt="Merged" /></td></tr>
+    <tr><td><a href="https://github.com/kvcache-ai/Mooncake/pull/5755">Mooncake #5755</a></td><td align="left">Multi-node hierarchical AllReduce</td><td align="center"><img src="https://img.shields.io/badge/Open-243B53?style=flat" alt="Open" /></td></tr>
+    <tr><td><a href="https://github.com/kvcache-ai/Mooncake/pull/5792">Mooncake #5792</a></td><td align="left">Host identity and local-only transport</td><td align="center"><img src="https://img.shields.io/badge/Open-243B53?style=flat" alt="Open" /></td></tr>
+    <tr><td><a href="https://github.com/verl-project/verl/pull/9035">veRL #9035</a></td><td align="left">SGLang recovery after a canceled pause</td><td align="center"><img src="https://img.shields.io/badge/Open-243B53?style=flat" alt="Open" /></td></tr>
   </tbody>
 </table>
 
