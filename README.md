@@ -21,12 +21,17 @@
 
 ## Selected Contributions
 
-| Project | Contribution | Status |
-| --- | --- | --- |
-| [Mooncake #6426](https://github.com/kvcache-ai/Mooncake/pull/6426) | Add opt-in p50 and p95 latency reporting to pgbench | ![status](https://img.shields.io/badge/status-merged-8957e5?labelColor=0d1117) |
-| [Mooncake #5755](https://github.com/kvcache-ai/Mooncake/pull/5755) | Add hierarchical AllReduce for multi-node process groups | ![status](https://img.shields.io/badge/status-open-2f81f7?labelColor=0d1117) |
-| [Mooncake #5792](https://github.com/kvcache-ai/Mooncake/pull/5792) | Publish host identity and scope low-latency transport to local peers | ![status](https://img.shields.io/badge/status-open-2f81f7?labelColor=0d1117) |
-| [veRL #9035](https://github.com/verl-project/verl/pull/9035) | Restore the SGLang generation gate if rollout pause is canceled | ![status](https://img.shields.io/badge/status-open-2f81f7?labelColor=0d1117) |
+<table align="center">
+  <thead>
+    <tr><th>Project</th><th align="left">Contribution</th><th>Status</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://github.com/kvcache-ai/Mooncake/pull/6426">Mooncake #6426</a></td><td align="left">Add opt-in p50 and p95 latency reporting to pgbench</td><td align="center">Merged</td></tr>
+    <tr><td><a href="https://github.com/kvcache-ai/Mooncake/pull/5755">Mooncake #5755</a></td><td align="left">Add hierarchical AllReduce for multi-node process groups</td><td align="center">Open</td></tr>
+    <tr><td><a href="https://github.com/kvcache-ai/Mooncake/pull/5792">Mooncake #5792</a></td><td align="left">Publish host identity and scope low-latency transport to local peers</td><td align="center">Open</td></tr>
+    <tr><td><a href="https://github.com/verl-project/verl/pull/9035">veRL #9035</a></td><td align="left">Restore the SGLang generation gate if rollout pause is canceled</td><td align="center">Open</td></tr>
+  </tbody>
+</table>
 
 ## Start Here
 
